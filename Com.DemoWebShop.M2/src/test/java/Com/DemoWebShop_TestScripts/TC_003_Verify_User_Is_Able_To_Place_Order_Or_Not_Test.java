@@ -13,7 +13,7 @@ public class TC_003_Verify_User_Is_Able_To_Place_Order_Or_Not_Test extends BaseT
 
 	@Test
 	public void placeOrder() throws IOException, InterruptedException {
-
+		System.out.println("Place Order Script");
 		homePage.getSerachTextField().sendKeys(fileUtil.readDataFromPropertyFile("productName"));
 		homePage.getSearchBtn().click();
 
